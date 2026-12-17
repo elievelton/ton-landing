@@ -16,7 +16,7 @@ export type TonRatesMeta = {
 
 export const tonRatesMeta: TonRatesMeta = {
   "status": "success",
-  "fetchedAt": "2026-12-16T20:06:55.858Z",
+  "fetchedAt": "2026-12-17T17:01:18.204Z",
   "sourceRatesUpdatedAt": "2026-10-26T14:37:43.241Z",
   "sourceConditionsUpdatedAt": "2026-10-26T14:37:43.241Z",
   "plans": 12,
